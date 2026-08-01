@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ariyan Khan - প্রফেশনাল ডিজিটাল মার্কেটিং</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f9f9f9; color: #333; text-align: center; }
+        
+        /* নেভবার */
+        nav { background: #111; color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .logo { font-size: 20px; font-weight: bold; color: #007bff; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 15px; font-size: 14px; transition: 0.3s; }
+        .nav-links a:hover { color: #007bff; }
+
+        /* হিরো সেকশন */
+        header { background: linear-gradient(135deg, #007bff, #0056b3); color: white; padding: 80px 20px; animation: fadeIn 1.5s ease-in-out; }
+        header h1 { font-size: 32px; margin-bottom: 10px; }
+        header p { font-size: 16px; margin-bottom: 25px; opacity: 0.9; }
+        .btn { display: inline-block; background: #28a745; color: white; padding: 14px 30px; text-decoration: none; border-radius: 30px; font-weight: bold; font-size: 16px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: 0.3s; }
+        .btn:hover { background: #218838; transform: translateY(-2px); }
+
+        /* সার্ভিস সেকশন */
+        .services { padding: 50px 20px; max-width: 600px; margin: 0 auto; }
+        .services h2 { margin-bottom: 30px; color: #222; }
+        .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); text-align: left; margin-bottom: 20px; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.1); }
+        .card h3 { color: #007bff; margin-bottom: 10px; }
+
+        /* ফ্লোটিং কন্টাক্ট বাটন */
+        .floating-contact { padding: 30px 20px; background: #fff; margin-top: 20px; }
+        .chat-btn { display: inline-block; padding: 12px 20px; margin: 5px; border-radius: 25px; color: white; font-weight: bold; text-decoration: none; font-size: 14px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .whatsapp { background: #25d366; }
+        .messenger { background: #0084ff; }
+        .facebook { background: #1877f2; }
+
+        /* ফুটার */
+        footer { background: #111; color: white; padding: 30px 20px; font-size: 14px; margin-top: 20px; }
+        footer p { margin: 5px 0; opacity: 0.8; }
+
+        /* অ্যানিমেশন */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- নেভবার -->
+    <nav>
+        <div class="logo">Ariyan.Dev</div>
+        <div class="nav-links">
+            <a href="#">হোম</a>
+            <a href="#services">সার্ভিস</a>
+            <a href="#contact">যোগাযোগ</a>
+        </div>
+    </nav>
+
+    <!-- হিরো সেকশন -->
+    <header>
+        <h1>হ্যালো! আমি Ariyan Khan</h1>
+        <p>আপনার ব্যবসার সঠিক ডিজিটাল সমাধান ও প্রফেশনাল মার্কেটিং সার্ভিস।</p>
+        <a href="#contact" class="btn">সার্ভিসগুলো দেখুন</a>
+    </header>
+
+    <!-- সার্ভিস সেকশন -->
+    <section class="services" id="services">
+        <h2>আমার সেবাসমূহ</h2>
+        <div class="card">
+            <h3>🚀 সোশ্যাল মিডিয়া মার্কেটিং</h3>
+            <p>ফেসবুক ও ইনস্টাগ্রামে সঠিক টার্গেটেড কাস্টমারের কাছে আপনার ব্যবসার বিজ্ঞাপন পৌঁছে দিন।</p>
+        </div>
+        <div class="card">
+            <h3>📈 ব্র্যান্ড গ্রোথ ও প্রমোশন</h3>
+            <p>আপনার পেজ বা ব্র্যান্ডের প্রফেশনাল ব্র্যান্ডিং এবং রিচ বাড়াতে সাহায্য করি।</p>
+        </div>
+    </section>
+
+    <!-- সরাসরি যোগাযোগের সেকশন -->
+    <div class="floating-contact" id="contact">
+        <h3>সরাসরি কথা বলুন</h3>
+        <p>যেকোনো প্রয়োজনে আমাদের সাথে যোগাযোগ করতে পারেন:</p>
+        <br>
+        <a href="https://wa.me/+8801924848071" target="_blank" class="chat-btn whatsapp">💬 WhatsApp</a>
+        <a href="https://m.me/" target="_blank" class="chat-btn messenger">💬 Messenger</a>
+        <a href="https://www.facebook.com/share/192WtaW7ok/" target="_blank" class="chat-btn facebook">👥 ফেসবুক প্রোফাইল</a>
+    </div>
+
+    <!-- ফুটার -->
+    <footer>
+        <p>পরিচালনায়: Ariyan Khan</p>
+        <p>ইমেইল: Xariyan668@gmail.com</p>
+        <p>&copy; ২০২৬ সকল অধিকার সংরক্ষিত।</p>
+    </footer>
+
+</body>
+</html>
+
+  
+  
+    
+
+
